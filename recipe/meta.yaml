@@ -3,7 +3,7 @@
 
 package:
   name: r-nlmixr2data
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8555db27117eac430a97ea984c0d7eed2277aedaddc7e39eb3d943527ccb6650
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
